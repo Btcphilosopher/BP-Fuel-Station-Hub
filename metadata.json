@@ -1,0 +1,6 @@
+{
+  "name": "BP Fuel Station Hub",
+  "description": "An interactive mobile app simulator, staff terminal, admin dashboard, and production-ready Android Kotlin/Compose codebase generator for BP Fuel Stations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
